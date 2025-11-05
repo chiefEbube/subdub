@@ -21,7 +21,6 @@ const subscriptionSchema = new mongoose.Schema({
     frequency: {
         type: String,
         enum: ['daily', 'weekly', 'monthly', 'yearly'],
-        required: [true, 'Frequency is required'],
     },
     category:{
         type: String,
